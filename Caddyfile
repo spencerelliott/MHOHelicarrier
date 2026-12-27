@@ -13,4 +13,10 @@ https://localhost {
     handle_path /AuthServer/* {
         reverse_proxy localhost:8080
     }
+
+    # Add G page, account management, and dashboard provided by the server
+    @web_frontend path /MTXStore/* /AccountManagement/* /ServerStatus /RegionReport /Metrics/* /Dashboard /Dashboard/*
+    handle @web_frontend {
+        reverse_proxy localhost:8080
+    }
 }

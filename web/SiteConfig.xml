@@ -30,7 +30,7 @@
 	<str name="ChangePasswordURL" value="https://login.marvelheroes.com/dashboard/changepassword.php" />
 	<bool name="EnableLiveTips" value="true" />
 	<bool name="EnableLiveTipsDownloader" value="true" />
-	<str name="LoadScreenTipsURL" value="http://localhost/liveloadingtips.xml" />
+	<str name="LoadScreenTipsURL" value="http://localhost/LiveLoadingTips.xml" />
 	<int name="LiveTipsQueryInterval" value="15" />
 	<str name="ConfirmEmailFAQ" value="https://d5.parature.com/ics/support/default.asp?deptID=15144" />
 	<str name="YouTubeVideoPlayer" value="http://storecdn.marvelheroes.com/cdn/youtubePlayer.html?videoId=%S&height=%d&width=%d&protoId=%S" />
